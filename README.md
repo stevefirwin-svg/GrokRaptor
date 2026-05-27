@@ -1,0 +1,2 @@
+# GrokRaptor
+Trading model
