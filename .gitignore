@@ -1,0 +1,83 @@
+# RaptorForge .gitignore - Production Quant Trading
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv
+venv/
+ENV/
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Secrets & sensitive files (CRITICAL for real money)
+.env
+*.json  # Keep only if you want to commit sample configs; otherwise ignore all
+!config.py
+!backtest_universe.txt
+!RAPTOR_*.md
+position_ledger.json
+crypto_ledger.json
+cooldown_log.json
+hold_decisions.json
+entry_vetoes.json
+kelly_estimates.json
+macro_context.json
+raptor_state.json
+*.key
+*.pem
+
+# Data & results (large or generated)
+backtest_results/
+*.parquet
+*.csv
+*.xlsx
+cache/
+data/
+logs/
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Legacy / Temp
+legacy/
+archive/
+prompt_versions/
+.claude/
+
+# Jupyter / Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
